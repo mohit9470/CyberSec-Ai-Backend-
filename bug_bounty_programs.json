@@ -1,0 +1,20 @@
+[
+  {
+    "program_name": "Google VRP",
+    "in_scope": ["*.google.com", "google.com", "*.youtube.com", "youtube.com"],
+    "out_scope": ["*.corp.google.com", "private.google.com"],
+    "details": "Google Vulnerability Reward Program (VRP) covers all Google-owned web assets."
+  },
+  {
+    "program_name": "GitHub",
+    "in_scope": ["*.github.com", "github.com", "*.githubusercontent.com"],
+    "out_scope": ["enterprise.github.com"],
+    "details": "GitHub Security Bug Bounty program covers GitHub core platform services."
+  },
+  {
+    "program_name": "FastAPI VRP",
+    "in_scope": ["*.fastapi.tiangolo.com", "fastapi.tiangolo.com"],
+    "out_scope": [],
+    "details": "FastAPI Web Assets and Documentation VRP."
+  }
+]

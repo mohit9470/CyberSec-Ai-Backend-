@@ -1,0 +1,44 @@
+# Core
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.9
+pydantic>=2.8.2
+
+# Claude API
+anthropic==0.34.2
+
+# Cerebras API
+cerebras-cloud-sdk==1.67.0
+
+# HTTP client (for CVE lookups, Whisper API)
+httpx==0.27.2
+
+# Tools
+python-whois==0.9.5
+
+# Voice transcription (local Whisper)
+# Uncomment if using local Whisper:
+# openai-whisper==20240930
+# torch==2.4.0
+
+# Optional: OpenAI Whisper API (alternative to local)
+# openai==1.45.0
+
+# Async support
+anyio==4.6.0
+
+# Caching & Task Queues
+redis==5.0.8
+celery==5.4.0
+apscheduler==3.10.4
+
+# Database & ORM
+SQLAlchemy>=2.0.0
+aiosqlite>=0.20.0
+# asyncpg is required for PostgreSQL inside docker-compose but bypassed locally on Windows
+# asyncpg==0.29.0
+
+# Security & Monitoring (Phase 8)
+PyJWT==2.8.0
+passlib[bcrypt]==1.7.4
+prometheus-fastapi-instrumentator==7.0.0

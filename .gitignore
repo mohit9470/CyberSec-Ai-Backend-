@@ -1,0 +1,20 @@
+# SQLite Database
+cybersec.db
+*.db
+*.sqlite3
+
+# Python Virtual Environment
+venv/
+env/
+ENV/
+
+# Python Cache
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+.pytest_cache/
+
+# System specific files
+.DS_Store
+Thumbs.db
